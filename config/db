@@ -1,0 +1,7 @@
+const mongoose = require('mongoose');
+
+const db = async () => {
+    await mongoose.connect('mongodb+srv://hope:1234@cluster0.15o14.mongodb.net')
+}
+
+module.exports = db;
